@@ -181,10 +181,10 @@ h3.sub { margin-top: 26px; }
 .review .meta { color: var(--muted); font-size: 0.85rem; margin: 0 0 14px; }
 .review p:last-child { margin-bottom: 0; }
 
-.posts { display: grid; gap: 24px; max-width: 860px; }
+.posts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; align-items: start; }
 .post { padding: 0; overflow: hidden; }
 .post-img { width: 100%; height: auto; }
-.post-body { padding: 28px 32px 32px; }
+.post-body { padding: 24px 26px 28px; }
 .more summary { list-style: none; cursor: pointer; display: inline-block; margin-top: 4px; padding: 10px 22px; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 800; }
 .more summary::-webkit-details-marker { display: none; }
 .more summary:hover { background: var(--blue-dark); }
@@ -193,7 +193,7 @@ h3.sub { margin-top: 26px; }
 .more[open] .lbl-less { display: inline; }
 .more[open] summary { margin-bottom: 16px; background: var(--sky); color: var(--blue-dark); }
 .post-date { color: var(--muted); font-size: 0.85rem; font-weight: 600; margin: 0 0 8px; }
-.post-body .post-title { font-size: 1.6rem; line-height: 1.25; margin-bottom: 16px; }
+.post-body .post-title { font-size: 1.4rem; line-height: 1.25; margin-bottom: 16px; }
 /* Blog */
 .tag { display: inline-block; background: var(--sky); color: var(--blue-dark); border-radius: 999px; padding: 2px 12px; font-size: 0.78rem; font-weight: 700; margin-bottom: 10px; }
 .post-title a { color: var(--navy); text-decoration: none; }
@@ -235,7 +235,7 @@ body:not(:has(.page:target)) nav a[href="#home"] { background: var(--navy); colo
 main > .page { min-height: 60vh; }
 
 @media (max-width: 800px) {
-  .hero, .two-col, .grid-3, .degree, .hobby, .footer-grid, .contact-grid, .career, .cv { grid-template-columns: 1fr; }
+  .hero, .two-col, .grid-3, .degree, .hobby, .footer-grid, .contact-grid, .career, .cv, .posts { grid-template-columns: 1fr; }
   .cv { padding: 28px 24px 0; }
   .cv-text { padding-bottom: 8px; }
   .hobby-text { padding: 0 24px 24px; }
@@ -423,6 +423,19 @@ main > .page { min-height: 60vh; }
       <p class="intro">A new post every week about SAP, computer science, and what I'm learning.</p>
       <div class="posts">
         <!-- New blog posts: add new cards here, newest first, in the same format. -->
+        <article class="card post">
+          <img class="post-img" src="images/blog-joule.png" alt="Illustration of a glowing crystal with the title Joule, the SAP AI Copilot">
+          <div class="post-body">
+            <span class="tag">SAP learning</span>
+            <p class="post-date">December 25, 2026</p>
+            <h3 class="post-title">Meet Joule: The AI Copilot Reshaping SAP S/4HANA Procurement</h3>
+            <p>Navigating enterprise software used to mean memorizing transaction codes, clicking through layers of Fiori tiles, and manually hunting down document histories. With Joule, SAP’s generative AI copilot embedded directly inside SAP S/4HANA, that workflow shifts from clicking to conversing. Built with a deep understanding of your business data and role-based authorizations, Joule lets buyers and managers ask questions in plain language, pull up open Purchase Orders, check delivery statuses, summarize complex approval details, or draft operational insights in seconds.</p>
+            <details class="more">
+              <summary><span class="lbl-more">Read more</span><span class="lbl-less">Show less</span></summary>
+              <p>In Procure-to-Pay, the real advantage isn’t just speed; it is context. Rather than acting as a generic chatbot bolted onto the side of an ERP, Joule operates inside the same system architecture, respecting the exact governance, roles, and document flows that keep procurement accurate. As organizations move toward more autonomous supply chains, pairing core SAP S/4HANA fundamentals with tools like Joule turns everyday system navigation into faster, sharper decision-making.</p>
+            </details>
+          </div>
+        </article>
         <article class="card post">
           <img class="post-img" src="images/blog-procure-to-pay.png" alt="Diagram of the SAP S/4HANA Procure-to-Pay flow: request (PR), order (PO), receive (GR), invoice (IR), for stock and consumables">
           <div class="post-body">
