@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sadini Udara Gamage | Portfolio</title>
+<meta name="description" content="Sadini Udara Gamage: Master of Computer Science student and software engineer moving into an SAP career. Open to SAP roles, internships and software projects.">
+<style>
+:root {
+  --navy: #0b1b3a;
+  --navy-2: #12306b;
+  --blue: #0a6ed1;
+  --blue-dark: #0854a0;
+  --sky: #e8f1fd;
+  --amber: #ffb020;
+  --amber-dark: #e89a00;
+  --text: #1a2233;
+  --muted: #5b6578;
+  --bg: #f6f8fc;
+  --card: #ffffff;
+  --border: #e3e8f2;
+  --radius: 18px;
+  --shadow: 0 2px 4px rgba(11,27,58,0.04), 0 10px 30px rgba(11,27,58,0.08);
+  --shadow-hover: 0 4px 8px rgba(11,27,58,0.06), 0 18px 40px rgba(11,27,58,0.16);
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.65; overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { color: var(--blue-dark); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+h1, h2, h3 { color: var(--navy); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); font-weight: 800; }
+h3 { font-size: 1.15rem; font-weight: 700; }
+p { margin: 0 0 12px; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+section { padding: 64px 0 8px; }
+.eyebrow { display: inline-block; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); background: var(--sky); border-radius: 999px; padding: 4px 14px; margin: 0 0 14px; }
+.intro { color: var(--muted); font-size: 1.05rem; max-width: 680px; margin-bottom: 28px; }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+.site-header { box-shadow: 0 4px 20px rgba(11,27,58,0.08); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+.logo { font-weight: 800; font-size: 1.2rem; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+.logo::before { content: "S"; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: linear-gradient(135deg, var(--blue), var(--navy-2)); color: #fff; font-weight: 800; }
+.logo:hover { color: var(--blue); }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+nav a { display: inline-block; padding: 11px 20px; border-radius: 999px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 1.05rem; }
+nav a:hover { background: var(--sky); color: var(--blue-dark); }
+nav a.nav-cta { background: var(--amber); color: var(--navy); font-weight: 800; margin-left: 8px; padding: 12px 26px; box-shadow: 0 6px 16px rgba(255,176,32,0.4); }
+nav a.nav-cta:hover { background: var(--amber-dark); color: var(--navy); }
+
+/* Buttons */
+.btn { display: inline-block; padding: 14px 26px; border-radius: 999px; font-weight: 800; text-decoration: none; transition: background 0.2s, transform 0.2s, box-shadow 0.2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--amber); color: var(--navy); box-shadow: 0 8px 20px rgba(255,176,32,0.35); }
+.btn-primary:hover { background: var(--amber-dark); color: var(--navy); }
+.btn-ghost { background: rgba(255,255,255,0.1); color: #fff; border: 1.5px solid rgba(255,255,255,0.4); }
+.btn-ghost:hover { background: rgba(255,255,255,0.2); color: #fff; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+
+/* Hero band */
+.hero-band { padding: 0; background: radial-gradient(circle at 80% 30%, rgba(10,110,209,0.55), transparent 55%), radial-gradient(circle at 10% 90%, rgba(255,176,32,0.16), transparent 40%), linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; overflow: hidden; }
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: end; padding-top: 64px; }
+.hero-text { padding-bottom: 72px; align-self: center; }
+.hero h1 { color: #fff; }
+.hero h1 mark { background: none; color: var(--amber); }
+.badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+.badge { display: inline-block; background: rgba(255,176,32,0.15); color: #ffd27a; border: 1px solid rgba(255,176,32,0.5); border-radius: 999px; padding: 4px 14px; font-size: 0.85rem; font-weight: 700; }
+.badge.live::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #3ddc84; }
+.lead { font-size: 1.15rem; color: #cdd7ec; max-width: 560px; }
+.chips { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; padding: 0; list-style: none; }
+.chips li { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 12px; padding: 6px 14px; font-size: 0.88rem; color: #e6ecfa; }
+.hero-visual { position: relative; max-width: 460px; width: 100%; margin-left: auto; aspect-ratio: 4 / 5; }
+.hero-visual::before { content: ""; position: absolute; left: -10%; right: -10%; top: 4%; bottom: 0; background: radial-gradient(ellipse at 50% 42%, rgba(120,175,255,0.34) 0%, rgba(120,175,255,0.12) 38%, transparent 68%); }
+.hero-visual::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -6px; height: 26px; background: radial-gradient(ellipse at center, rgba(0,0,0,0.38), transparent 70%); filter: blur(6px); }
+.hero-visual img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: contain; object-position: bottom; filter: contrast(1.05) saturate(1.06) brightness(1.04) drop-shadow(0 0 2px rgba(190,220,255,0.55)) drop-shadow(0 0 26px rgba(90,150,255,0.35)) drop-shadow(0 18px 22px rgba(0,0,0,0.35)); }
+
+/* Cards */
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+
+.why .icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--sky); color: var(--blue); font-size: 1.3rem; font-weight: 800; margin-bottom: 14px; }
+.why blockquote { margin: 0 0 14px; color: var(--text); font-size: 1rem; }
+.why cite { font-style: normal; font-size: 0.85rem; color: var(--muted); }
+.why cite strong { color: var(--navy); }
+
+.masonry { columns: 3 260px; column-gap: 20px; }
+.masonry > * { break-inside: avoid; margin-bottom: 20px; }
+.photo-card { padding: 0; overflow: hidden; margin-left: 0; margin-right: 0; }
+.photo-card img { width: 100%; height: auto; }
+.banner-photo { padding-top: 24px; }
+.skidata { margin: 0; border-radius: 28px; }
+.skidata img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 68%; }
+.photo-card figcaption { padding: 14px 20px; font-weight: 700; color: var(--navy); }
+
+/* CTA band */
+.cta-band { margin-top: 72px; padding: 0; }
+.cta-inner { background: linear-gradient(135deg, var(--navy), var(--navy-2)); border-radius: 28px; padding: 48px 32px; text-align: center; color: #cdd7ec; position: relative; overflow: hidden; }
+.cta-inner::after { content: ""; position: absolute; width: 280px; height: 280px; right: -80px; top: -120px; border-radius: 50%; background: rgba(255,176,32,0.18); }
+.cta-inner h2 { color: #fff; position: relative; }
+.cta-inner p { max-width: 560px; margin: 0 auto 8px; position: relative; }
+.cta-inner .actions { justify-content: center; position: relative; }
+
+/* About */
+.timeline-item { border-left: 4px solid var(--blue); padding-left: 16px; margin-top: 14px; }
+.timeline-item .date { color: var(--blue); font-weight: 700; font-size: 0.9rem; margin: 0; }
+.timeline-item h4 { margin: 2px 0 4px; font-size: 1.1rem; color: var(--navy); }
+.timeline-item p:last-child { margin: 0; }
+
+.avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: 50% 25%; flex: none; border: 3px solid #fff; box-shadow: 0 0 0 2px var(--amber), var(--shadow); }
+.avatar.sm { width: 40px; height: 40px; border-width: 2px; }
+.avatar.initials { display: grid; place-items: center; background: var(--sky); color: var(--blue-dark); font-weight: 800; font-size: 1rem; }
+.avatar.sm.initials { font-size: 0.8rem; }
+.reviewer { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.reviewer .meta { margin: 0; }
+.by { display: flex; align-items: center; gap: 12px; }
+.btn-blue { background: var(--blue); color: #fff; }
+.btn-blue:hover { background: var(--blue-dark); color: #fff; }
+.btn-outline { background: #fff; color: var(--navy); border: 1.5px solid var(--navy); }
+.btn-outline:hover { background: var(--sky); color: var(--navy); }
+.cv-actions { margin: 0 0 24px; }
+.about-photo { margin-top: 20px; }
+.career { margin-top: 0; display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: end; overflow: hidden; padding-bottom: 0; }
+.career-text { padding-bottom: 28px; align-self: center; }
+.career-text h3, .why-sap { display: inline-block; font-size: 1.55rem; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; line-height: 1.2; margin: 0 0 12px; background: linear-gradient(transparent 62%, rgba(255,176,32,0.55) 62%); padding: 0 6px; margin-left: -6px; }
+.why-sap { margin-top: 30px; }
+.why-block { position: relative; margin-top: 26px; padding: 22px 24px; border-radius: 20px; overflow: hidden; isolation: isolate; border: 1px solid var(--border); }
+.why-block::before { content: ""; position: absolute; inset: -12px; z-index: -2; background: url("images/sap-cloud.png") center / cover no-repeat; filter: blur(5px) saturate(1.1); opacity: 0.55; }
+.why-block::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,255,255,0.72)); }
+.why-block .why-sap { margin-top: 0; }
+.why-block p:last-child { margin-bottom: 0; color: var(--text); }
+.career-img { width: 100%; max-height: 380px; object-fit: contain; object-position: bottom right; }
+.hobby { display: grid; grid-template-columns: 280px 1fr; gap: 28px; align-items: center; margin-top: 20px; padding: 0; overflow: hidden; }
+.hobby img { width: 100%; height: 100%; min-height: 220px; object-fit: cover; }
+.language img { object-fit: contain; background: #fff; padding: 12px; }
+.hobby-text { padding: 28px 28px 28px 0; }
+.cv { margin-top: 56px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: end; background: linear-gradient(135deg, #eef4fc, #f8fbff); border: 1px solid var(--border); border-radius: 28px; padding: 40px 40px 0; overflow: hidden; box-shadow: var(--shadow); }
+.cv-text { align-self: center; padding-bottom: 40px; }
+.cv-img { width: 100%; max-height: 340px; object-fit: contain; object-position: bottom right; }
+.timeline-item + .timeline-item { margin-top: 22px; }
+.timeline-item .place { color: var(--muted); margin: 0 0 6px; }
+.timeline-item ul { margin: 6px 0 0; padding-left: 18px; }
+.timeline-item li { margin-bottom: 4px; }
+h3.sub { margin-top: 26px; }
+.edu-title { margin-top: 8px; }
+.degrees { display: grid; gap: 20px; margin-bottom: 56px; }
+.degree { display: grid; grid-template-columns: 150px 1fr; gap: 28px; }
+.degree-side { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.logo-tile { width: 104px; height: 104px; border-radius: 22px; background: #fff; border: 1px solid var(--border); display: grid; place-items: center; padding: 14px; box-shadow: var(--shadow); }
+.logo-tile img { width: 100%; height: 100%; object-fit: contain; }
+.pill { background: var(--sky); color: var(--navy); border-radius: 999px; padding: 4px 14px; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.count { color: var(--amber-dark); font-weight: 800; font-size: 0.95rem; }
+.degree-body h4 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 8px; color: var(--navy); letter-spacing: -0.01em; }
+.degree-meta { display: flex; gap: 8px 24px; flex-wrap: wrap; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+.degree-meta span + span { color: var(--blue); }
+.degree-desc { color: var(--muted); }
+.facts { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 0; }
+.facts div { background: var(--bg); border-radius: 14px; padding: 10px 16px; }
+.facts dt { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 2px 0 0; font-weight: 800; color: var(--navy); }
+/* Reviews */
+.review { position: relative; }
+.review::before { content: "\201C"; position: absolute; top: 10px; right: 22px; font-size: 4rem; line-height: 1; color: var(--amber); font-weight: 800; }
+.review { border-top: 5px solid var(--rc, var(--blue)); }
+.masonry > .review:nth-child(1) { --rc: #0a6ed1; --rbg: #eaf3ff; --rborder: #cfe2fa; }
+.masonry > .review:nth-child(2) { --rc: #e89a00; --rbg: #fff6e0; --rborder: #ffe3a6; }
+.masonry > .review:nth-child(3) { --rc: #0f9d8a; --rbg: #e6f7f3; --rborder: #bde8de; }
+.review { background: var(--rbg, #fff); border-color: var(--rborder, var(--border)); border-top-color: var(--rc); }
+.review::before { color: var(--rc); }
+.review .meta { color: #4c566a; }
+.review .author { font-weight: 800; color: var(--navy); margin: 0; }
+.review .meta { color: var(--muted); font-size: 0.85rem; margin: 0 0 14px; }
+.review p:last-child { margin-bottom: 0; }
+
+.posts { display: grid; gap: 24px; max-width: 860px; }
+.post { padding: 0; overflow: hidden; }
+.post-img { width: 100%; height: auto; }
+.post-body { padding: 28px 32px 32px; }
+.more summary { list-style: none; cursor: pointer; display: inline-block; margin-top: 4px; padding: 10px 22px; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 800; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary:hover { background: var(--blue-dark); }
+.more summary:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+.more .lbl-less, .more[open] .lbl-more { display: none; }
+.more[open] .lbl-less { display: inline; }
+.more[open] summary { margin-bottom: 16px; background: var(--sky); color: var(--blue-dark); }
+.post-date { color: var(--muted); font-size: 0.85rem; font-weight: 600; margin: 0 0 8px; }
+.post-body .post-title { font-size: 1.6rem; line-height: 1.25; margin-bottom: 16px; }
+/* Blog */
+.tag { display: inline-block; background: var(--sky); color: var(--blue-dark); border-radius: 999px; padding: 2px 12px; font-size: 0.78rem; font-weight: 700; margin-bottom: 10px; }
+.post-title a { color: var(--navy); text-decoration: none; }
+.post-title a:hover { text-decoration: underline; }
+.post .muted { color: var(--muted); font-size: 0.9rem; }
+
+/* Contact */
+.contact-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.contact-rows li { display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 14px 18px; box-shadow: var(--shadow); }
+.contact-rows .ci { flex: none; width: 48px; height: 48px; border-radius: 14px; background: var(--amber); color: var(--navy); display: grid; place-items: center; }
+.contact-rows .lbl { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.contact-rows a, .contact-rows .val { font-weight: 700; color: var(--navy); text-decoration: none; word-break: break-word; }
+.contact-rows a:hover { color: var(--blue); text-decoration: underline; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; }
+.contact-photo { display: flex; flex-direction: column; margin: 0; }
+.contact-photo img { flex: 1; min-height: 260px; object-fit: cover; }
+.contact-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.contact-list strong { margin-right: 6px; color: var(--navy); }
+.contact-list a { word-break: break-word; }
+
+.site-footer { margin-top: 80px; background: var(--navy); color: #aab6d3; border-top: 6px solid var(--amber); padding: 56px 0 0; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.5fr; gap: 36px; }
+.site-footer h2 { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #fff; margin: 0 0 16px; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.site-footer a { color: #aab6d3; text-decoration: none; word-break: break-word; }
+.site-footer a:hover { color: var(--amber); }
+.foot-logo { font-size: 1.5rem; font-weight: 800; color: #fff; letter-spacing: -0.01em; margin-bottom: 10px; }
+.foot-logo span { color: var(--amber); }
+.foot-bottom { margin-top: 44px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px; padding-bottom: 24px; }
+.foot-bottom p { margin: 0; }
+
+/* Separate pages: only the section named in the URL shows; Home by default */
+main:has(:target) > .page:not(:target):not(:has(:target)) { display: none; }
+main:not(:has(:target)) > .page:not(#home) { display: none; }
+body:has(#about:target) nav a[href="#about"],
+body:has(#blog:target) nav a[href="#blog"],
+body:has(#home:target) nav a[href="#home"],
+body:not(:has(.page:target)) nav a[href="#home"] { background: var(--navy); color: #fff; }
+main > .page { min-height: 60vh; }
+
+@media (max-width: 800px) {
+  .hero, .two-col, .grid-3, .degree, .hobby, .footer-grid, .contact-grid, .career, .cv { grid-template-columns: 1fr; }
+  .cv { padding: 28px 24px 0; }
+  .cv-text { padding-bottom: 8px; }
+  .hobby-text { padding: 0 24px 24px; }
+  .degree-side { flex-direction: row; align-items: center; flex-wrap: wrap; }
+  .hero-text { padding-bottom: 8px; }
+  .hero-visual { margin: 0 auto; max-width: 340px; }
+  .cta-inner { padding: 36px 20px; }
+}
+@media (max-width: 480px) {
+  nav a { padding: 8px 12px; font-size: 0.9rem; }
+  nav a.nav-cta { padding: 8px 16px; }
+  h2 { font-size: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card, .btn { transition: none; }
+  .card:hover, .btn:hover { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="#home">Sadini Udara Gamage</a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a class="nav-cta" href="#contact">Hire me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page" id="home">
+
+    <section class="hero-band" aria-labelledby="home-title">
+      <div class="container hero">
+        <div class="hero-text">
+          <div class="badges">
+            <span class="badge">Currently learning SAP</span>
+            <span class="badge live">Open to SAP roles and internships</span>
+          </div>
+          <h1 id="home-title">Hi, I'm Sadini. Curious, motivated, and growing into <mark>SAP.</mark></h1>
+          <p class="lead">Master of Computer Science student at Paris Lodron Universität Salzburg, with a background in software engineering, clean code, and teamwork. I'm building my path toward SAP, combining technical skills with a strong drive to learn.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Hire me</a>
+            <a class="btn btn-ghost" href="#reviews">Read my reviews</a>
+          </div>
+          <ul class="chips" aria-label="Quick facts">
+            <li>M.Sc. Computer Science</li>
+            <li>Learning SAP</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img src="images/main-photo.png" alt="Sadini Udara Gamage, portrait">
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="reviews" aria-labelledby="reviews-title">
+        <p class="eyebrow">Reviews</p>
+        <h2 id="reviews-title">What colleagues say</h2>
+        <p class="intro">Recommendations from people I've worked with on LinkedIn.</p>
+        <div class="masonry">
+          <article class="card review">
+            <div class="reviewer">
+              <img class="avatar" src="images/adrian-erlacher.png" alt="Adrian Erlacher, portrait">
+              <div>
+                <p class="author">Adrian Erlacher</p>
+                <p class="meta">Systems Engineer | Security Researcher · August 26, 2025</p>
+              </div>
+            </div>
+            <p>Sadini was an outstanding intern on our Java project at SKIDATA. Beyond solid technical work, clean code, sensible tests, and steady progress. She was a fantastic teammate: positive, respectful, and easy to collaborate with in pair sessions. She also has fantastic soft skills and integrates perfectly into new environments, she listens, learns fast, and follows through.</p>
+            <p>Furthermore, she is very fast at grasping new concepts and ideas, and she is an honest and kind soul. I'd happily work with her again and highly recommend her for any role the future might bring to her. All in all, it was an absolute pleasure to get the chance to work with her on our project.</p>
+          </article>
+          <article class="card review">
+            <div class="reviewer">
+              <img class="avatar" src="images/gehan-fernando.png" alt="Gehan Fernando, portrait">
+              <div>
+                <p class="author">Gehan Fernando</p>
+                <p class="meta">Senior Software Engineer | Backend &amp; Microservices · April 22, 2025</p>
+              </div>
+            </div>
+            <p>I had the pleasure of working with Sadini Gamage, and I can confidently say she is an exceptional professional. Sadini brings a rare combination of talent, motivation, and a genuine eagerness to learn and grow. From the start, she impressed me with her ability to quickly grasp new concepts and contribute meaningfully to projects.</p>
+            <p>What truly stands out about Sadini is her proactive attitude and strong work ethic. She consistently goes the extra mile to deliver high-quality results, all while maintaining a positive and collaborative spirit. Whether she's tackling a complex challenge or picking up a completely new skill, she does so with enthusiasm and determination.</p>
+            </article>
+          <article class="card review">
+          <div class="reviewer">
+            <img class="avatar" src="images/nadeera-sudusingha.png" alt="Nadeera Sudusingha, portrait">
+            <div>
+              <p class="author">Nadeera Sudusingha</p>
+              <p class="meta">Consultant Technology · April 22, 2025</p>
+            </div>
+          </div>
+          <p>I've had the pleasure of working with Sadini Gamage at Evicio Software Company, where we collaborated on several challenging projects. As an Associate Software Engineer, she consistently demonstrated a strong eagerness to learn, solid technical skills, and an admirable dedication to quality.</p>
+          <p>Sadini quickly grasps new concepts and applies them effectively. I was particularly impressed with her ability to take initiative and show ownership in tasks, even under tight deadlines. She also contribute positively to team discussions and are always open to feedback, which shows great potential for continuous growth.</p>
+        </article>
+        </div>
+    </section>
+
+    <section class="container banner-photo" aria-label="Photo with friends in front of SKIDATA GmbH">
+      <figure class="card photo-card skidata">
+        <img src="images/skidata-friends.jpg" alt="Sadini with friends in front of SKIDATA GmbH">
+      </figure>
+    </section>
+
+    <section class="container cta-band" aria-labelledby="cta-title">
+      <div class="cta-inner">
+        <h2 id="cta-title">Looking for a motivated engineer who learns fast?</h2>
+        <p>I'm open to conversations about SAP roles, internships, and software projects. Let's talk.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:sadini.makavita-gamage@stud.plus.ac.at">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/sadini-u-gamage/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="page" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <p class="eyebrow">About me</p>
+      <h2 id="about-title">My story and education</h2>
+      <div class="degrees" id="education">
+        <article class="card degree">
+          <div class="degree-side">
+            <div class="logo-tile"><img src="images/salzburg-logo.png" alt="University of Salzburg logo"></div>
+            <span class="pill">Degree</span>
+            <span class="count">01 / 02</span>
+          </div>
+          <div class="degree-body">
+            <h4>Master of Science, Computer Science</h4>
+            <p class="degree-meta"><span>University of Salzburg, Austria</span><span>20/03/2024 – Current</span></p>
+            <p class="degree-desc">Computer science studies covering Human-Computer Interaction, IT security, and distributed systems, plus machine learning applied to climate science.</p>
+            <dl class="facts">
+              <div><dt>Field of study</dt><dd>Computer Science</dd></div>
+              <div><dt>Type of credits</dt><dd>ECTS</dd></div>
+              <div><dt>Number of credits</dt><dd>120</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="card degree">
+          <div class="degree-side">
+            <div class="logo-tile"><img src="images/kelaniya-logo.png" alt="University of Kelaniya logo"></div>
+            <span class="pill">Degree</span>
+            <span class="count">02 / 02</span>
+          </div>
+          <div class="degree-body">
+            <h4>Bachelor of Arts (Hons.)</h4>
+            <p class="degree-meta"><span>University of Kelaniya, Sri Lanka</span><span>08/03/2017 – 12/03/2021</span></p>
+            <p class="degree-desc">Four-year honours degree at the Faculty of Statistics and Computer Science, specialising in Software Systems — a strong foundation in software engineering, system design and modern programming.</p>
+            <p class="degree-desc">Thesis: Machine Learning-Based Disease Prediction System for Improved Healthcare Outcomes.</p>
+            <dl class="facts">
+              <div><dt>Field of study</dt><dd>Computer Studies</dd></div>
+              <div><dt>GPA</dt><dd>3.65</dd></div>
+              <div><dt>Type of credits</dt><dd>ECTS</dd></div>
+              <div><dt>Number of credits</dt><dd>240</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+      <article class="card career">
+        <div class="career-text">
+          <h3>Career direction</h3>
+          <p>My goal is to move into an SAP role. I'm learning SAP fundamentals and building on my experience with Java, C#, .NET, and teamwork in professional projects.</p>
+          <div class="why-block">
+            <h4 class="why-sap">Why move to SAP?</h4>
+            <p>I chose to transition into the SAP ecosystem because it sits at the core of how modern enterprises run their operations and supply chains. Driven by a strong personal interest in business processes, I have started self-learning Procurement in SAP S/4HANA using the official learning.sap.com platform. My ultimate goal is to build deep functional knowledge on the procurement side and translate that learning into real, hands-on experience in an enterprise environment.</p>
+          </div>
+        </div>
+        <img class="career-img" src="images/why-sap-sadini.png" alt="Illustration of a person thinking about SAP, global enterprise and career growth">
+      </article>
+    </div>
+  </section>
+
+  <section class="page" id="blog" aria-labelledby="blog-title">
+    <div class="container">
+      <p class="eyebrow">Blog</p>
+      <h2 id="blog-title">Notes from my learning journey</h2>
+      <p class="intro">A new post every week about SAP, computer science, and what I'm learning.</p>
+      <div class="posts">
+        <!-- New blog posts: add new cards here, newest first, in the same format. -->
+        <article class="card post">
+          <img class="post-img" src="images/blog-procure-to-pay.png" alt="Diagram of the SAP S/4HANA Procure-to-Pay flow: request (PR), order (PO), receive (GR), invoice (IR), for stock and consumables">
+          <div class="post-body">
+            <span class="tag">SAP learning</span>
+            <p class="post-date">December 25, 2026</p>
+            <h3 class="post-title">Mastering the Digital Pulse of Supply Chain: Procure-to-Pay in SAP S/4HANA</h3>
+            <p>In modern enterprise operations, external procurement is far more than simply placing an order and paying a bill, So I think it is a tightly integrated, end-to-end digital lifecycle known as Procure-to-Pay (P2P). Inside SAP S/4HANA, role-based Fiori apps like Manage Purchase Orders, Post Goods Receipt for Purchasing Document, and Make Supplier Invoice connect every department in real time. An internal requirement often begins as a Purchase Requisition (PR) and converts into a Purchase Order (PO), which is routed through automated approval workflows before reaching the supplier. Once the delivery truck arrives at the ideal place, posting a valuated Goods Receipt immediately generates both a Material Document (updating physical inventory) and an Accounting Document (updating the balance sheet), followed by the Supplier Invoice, which balances Accounts Payable through a seamless three-way match.</p>
+            <details class="more">
+              <summary><span class="lbl-more">Read more</span><span class="lbl-less">Show less</span></summary>
+              <p>Equally critical to mastering SAP S/4HANA Materials Management is understanding where that procurement value actually lands. When buying standard stock materials, costs flow into warehouse inventory until production or sales need them; however, for consumable items ordered for direct consumption for example, office supplies or project-specific equipment, no material master record is even required. By assigning an Account Assignment Category like Cost Center (K) or Project (P) directly on the PO line item, organizations bypass warehouse stock valuation entirely and expense the cost straight to the department or initiative footing the bill. Whether you are managing stock or direct consumption, grasping this interplay between logistics and finance transforms raw system transactions into genuine operational clarity.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Let's connect</h2>
+      <p class="intro">I'm open to conversations about SAP roles, internships, and software projects.</p>
+      <div class="contact-grid">
+        <ul class="contact-rows">
+          <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span><div><span class="lbl">Email</span><a href="mailto:sadini.makavita-gamage@stud.plus.ac.at">sadini.makavita-gamage@stud.plus.ac.at</a></div></li>
+          <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><span class="lbl">Phone</span><a href="tel:+4367762443312">+43 677 6244 3312</a></div></li>
+          <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v6M8 7.5v.01M12 16v-3.5a2 2 0 0 1 4 0V16M12 10v6"/></svg></span><div><span class="lbl">LinkedIn</span><a href="https://www.linkedin.com/in/sadini-u-gamage/" target="_blank" rel="noopener noreferrer">linkedin.com/in/sadini-u-gamage</a></div></li>
+          <li><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><span class="lbl">Location</span><span class="val">Steyr, Austria</span></div></li>
+        </ul>
+        <figure class="card photo-card contact-photo">
+          <img src="images/group-photo.jpg" alt="Sadini with a group of friends standing in front of a stone archway and iron gates">
+        </figure>
+      </div>
+
+      <div class="cv" aria-labelledby="cv-title">
+        <div class="cv-text">
+          <p class="eyebrow">My CV</p>
+          <h2 id="cv-title">View or download my CV</h2>
+          <div class="actions cv-actions">
+            <a class="btn btn-blue" href="Sadini-Gamage-CV.pdf" target="_blank" rel="noopener">View CV</a>
+            <a class="btn btn-outline" href="Sadini-Gamage-CV.pdf" download>Download CV (PDF)</a>
+          </div>
+        </div>
+        <img class="cv-img" src="images/cv-sadini.png" alt="Illustration of Sadini presenting her CV">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="foot-brand">
+      <p class="foot-logo">Sadini Udara Gamage<span>.</span></p>
+      <p>Master of Computer Science student and self-motivated SAP learner, passionate about enterprise systems and business processes.</p>
+    </div>
+    <nav aria-label="Footer pages">
+      <h2>Pages</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:sadini.makavita-gamage@stud.plus.ac.at">sadini.makavita-gamage@stud.plus.ac.at</a></li>
+        <li><a href="tel:+4367762443312">+43 677 6244 3312</a></li>
+        <li><a href="https://www.linkedin.com/in/sadini-u-gamage/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <p>© 2026 Sadini Udara Gamage</p>
+  </div>
+</footer>
+
+</body>
+</html>
